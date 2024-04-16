@@ -53,7 +53,12 @@ What is stackset? basically, stackset is feature, that allows aws to create thes
 
 
 
+## Commands:
 
+- To bootstrap (Inital process- do it 1st time): AWS_PROFILE=admin-deepjyot cdk bootstrap
+- To create CF template from the code: AWS_PROFILE=admin-deepjyot cdk synth 
+- To deploy and create resources: AWS_PROFILE=admin-deepjyot cdk deploy 
+- To destroy all resources (force flag to force delete) : AWS_PROFILE=admin-deepjyot cdk destroy --force
 
 
 
