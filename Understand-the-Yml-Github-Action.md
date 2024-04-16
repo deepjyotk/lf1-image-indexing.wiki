@@ -1,8 +1,30 @@
-name: Deploy AWS CDK
+
+## Key things to note:
+
+1. The `CDK Synth` will generate the cloud formation template.
+
+2. From cloud formation, you can check which events are getting called, there's an option over there to check it, sice rn 
+I've given "MORE THAN REQUIRED" permission to the role[github role], we can do it later and change accordingly --> BETTER SECURITY.
+
+3. Workflow:
+- configure the aws credentials, simply means that let the user access the role, we have created with Github Identity Provider.
+ > It's like giving creating role for github action, and also creating the user which can "ASSUME ROLE And TAG SESSION" for this role.
+
+- install npm for aws cdk --> aws cdk requires it/
+
+- install requirements --> install dependencies for our code from the requirements.txt :)
+
+- CDK syth --> hey github action, create a cloud formation template for me.
+
+- CDK bootstrap --> this is required for the new aws account. [account number and the region it takes to bootstrap.]
+
+- CDK Deploy --> deploy's the code adn create the reources in AWS :)
 
 
 ```
+
 # Controls when the action will run. 
+name: Deploy AWS CDK
 on:
   # push:
   #   branches: [ master ]
