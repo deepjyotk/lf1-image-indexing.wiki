@@ -10,7 +10,7 @@ I've given "MORE THAN REQUIRED" permission to the role[github role], we can do i
 - configure the aws credentials, simply means that let the user access the role, we have created with Github Identity Provider.
  > It's like giving creating role for github action, and also creating the user which can "ASSUME ROLE And TAG SESSION" for this role.
 
-- install npm for aws cdk --> aws cdk requires it/
+- install npm for aws cdk --> aws cdk requires it
 
 - install requirements --> install dependencies for our code from the requirements.txt :)
 
