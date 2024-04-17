@@ -148,16 +148,16 @@ By following these steps, your Flask application should now be successfully runn
 
 
 
-# 3. Setting up the environment Variable - Github
+# 3. **Setting up the environment Variable - Github**
 
-1. Step 1
+## 1. Step 1
 <img width="1699" alt="image" src="https://github.com/deepjyotk/lf1-image-indexing/assets/45242325/ee6b576c-4ab6-45e9-a7be-064ea21cbc78">
 
-2. Step 2 - adding in yml file
+## 2. Step 2 - adding in yml file
 <img width="583" alt="image" src="https://github.com/deepjyotk/lf1-image-indexing/assets/45242325/1475590d-22e3-4484-bde1-f486187487ff">
 
 
-3. Step 3 - Import OS and access in Python 
+## 3. Step 3 - Import OS and access in Python
 
 <img width="646" alt="image" src="https://github.com/deepjyotk/lf1-image-indexing/assets/45242325/904e9fe9-cfba-4a16-81b7-923f24519503">
 
