@@ -40,9 +40,9 @@ This workflow integrates GitHub Actions with AWS using OIDC for a secure, seamle
 
 
 
-# ImageInquiryUI
+# ImageInquiryUI Setup
 
-# Deploying Flask App on AWS EC2 Instance
+## Deploying Flask App on AWS EC2 Instance
 
 This guide provides detailed steps for deploying a Flask application on an Amazon EC2 instance, using Gunicorn as the WSGI server and Nginx as the web server.
 
