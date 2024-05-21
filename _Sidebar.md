@@ -1,1 +1,1 @@
-<img width="485" alt="image" src="https://github.com/deepjyotk/lf1-image-indexing/assets/45242325/e3e9e469-b98a-40c5-91df-104d789594b7">
+<img width="826" alt="image" src="https://github.com/deepjyotk/lf1-image-indexing/assets/45242325/bb0f0597-b50b-416c-8a11-b5015a943081">
